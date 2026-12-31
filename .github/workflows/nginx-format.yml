@@ -29,10 +29,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Check Nginx formatting
-        uses: soulteary/nginx-format-action@483f27d8115f4044a83a099839eb1cffdb9e0da4 # v1.1.0
+        uses: soulteary/nginx-format-action@7350089f1417d1d29bc9c8ca1277e3fda24f7eb4 # v1.1.2
         with:
           path: conf
           mode: check
           indent: 4
           indent-char: space
-          version: v2.6.3
+          version: v2.6.6
